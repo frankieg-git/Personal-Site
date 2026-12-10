@@ -1,12 +1,14 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My First Webpage</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <h1>Francesca Gianakopoulos</h1>
-  <img src="headshot.jpg" alt="Headshot of Frankie, author of page">
+  <img src="headshot.jpg" alt="Headshot of Frankie, author of page" width="546" height="562">
   <nav>
     <ul>
         <li><a href="#About">About</a></li>
@@ -16,12 +18,12 @@
   </nav>
   
   <main>
-    <section id="About">
+    <section id="About" class="content-box">
         <h2>About Me!</h2>
         <p>Hello! My name is Francesca but you can just call me Frankie! I am currently pursuing my computer science degree at Western Governors University. I have a previous Bachelor of Science in Nursing from New York University, and am excited to be pursuing this new path.</p>
-        <p>When I'm not in class, I am honing my skills in Python. I hope to continue to create projects that display my skills and contribute to my passion for back-ed development.</p>
+        <p>When I'm not in class, I am honing my skills in Python. I hope to continue to create projects that display my skills and contribute to my passion for back-end development.</p>
     </section>
-    <section id="Skills">
+    <section id="Skills" class="content-box">
         <h2>Skills</h2>
         <ul>
             <li>HTML</li>
@@ -31,7 +33,7 @@
             <li>Python</li>
         </ul>
     </section>
-    <section id="Contact">
+    <section id="Contact" class="content-box">
         <h2>Contact Me</h2>
         <form>
             <label for="name">Name:</label>
